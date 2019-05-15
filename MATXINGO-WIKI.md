@@ -11,7 +11,7 @@ Welcome to Matxingo
 * LED
 * 2xLM35
 
-LIBRERIAS UTILIZADAS
+Librerias utilizadas
 * #include <TinyGPS.h>
 * #include <SoftwareSerial.h>
 * #include <TinyGPS.h> // LIBRERIA DEL GPS
