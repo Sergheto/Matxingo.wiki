@@ -10,6 +10,8 @@ Welcome to Matxingo
 * I2C
 * LED
 * 2xLM35
+* Altavoz
+* Microfono
 
 -Librerias utilizadas
 * #include <TinyGPS.h>
@@ -19,12 +21,11 @@ Welcome to Matxingo
 * #include <stdlib.h>// INCLUDES PARA EL MODULO A7
 * #include<stdio.h> 
 * #include<string.h>
-* #define DEBUG true
 * #include <LiquidCrystal_I2C.h> // Libreria LCD_I2C
 
 -Conexiones:
 
-Pines Totales utilizados en el Arduino MEGA
+Pins Totales utilizados en el Arduino MEGA
 
 * Modulo GPS
 -PIN 10 TX
@@ -68,6 +69,9 @@ Pines Totales utilizados en el Arduino MEGA
 
 
 
-ESQUEMA CONEXIONES![](https://github.com/Sergheto/Matxingo/blob/master/SERGEI%20GITHUB%20MATXINGO.png?raw=true)
+-Esquema Conexiones
+
+El arduino mega estara alimentado por 9v y sera el encargado de suministrar 5v al resto de componentes
+![](https://github.com/Sergheto/Matxingo/blob/master/SERGEI%20GITHUB%20MATXINGO.png?raw=true)
 
 
