@@ -1,5 +1,5 @@
 Welcome to the Matxingo wiki!
-Welcome to Matxingo 
+
 
 -Componentes utilizados:
 
